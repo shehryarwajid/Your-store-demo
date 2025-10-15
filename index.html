@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Store — Demo (Front-end)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><a href="#/">Your Store </a></div>
+
+      <div class="search">
+        <input id="globalSearch" placeholder="Search products, brands and more">
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <nav>
+        <a href="#/products" data-lang="products">Products</a>
+		<a href="#/admin" data-lang="admin" id="adminlink"> Admin </a>
+		<!-- <a href="#/admin" data-lang="admin" id="adminLink" style="display:none">Admin</a> -->
+        <a href="#/cart" data-lang="cart">Cart <span id="cartCount" class="cart-count" style="display:none">0</span></a>
+        <a href="#/orders" id="myOrdersLink" >Orders</a>
+		<a href="#/login" data-lang="login" id="loginlink"> Login </a>
+        <button id="langToggle" class="secondary">اردو / EN</button>
+		<!-- <a href="#/login" data-lang="login" id="loginLink">Login</a> -->
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="app" style="padding:18px 0"></main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; Your Store — Demo (front-end). Easypaisa on Delivery is implemented as a demo payment method.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
